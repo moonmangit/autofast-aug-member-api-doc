@@ -21,4 +21,156 @@ auth:bearer {
 
 docs {
   api/member/balance-trancations คือ ฟังก์ชั่นสำหรับดูรายการเคลื่อนไหวในกระเป๋าเงินของเมมเบอร์
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "merchantId": 1,
+        "memberId": 6,
+        "username": "xxxx0699",
+        "process": "deposit",
+        "wallet": "main",
+        "amount": "1.0000",
+        "bfBalance": "101.0000",
+        "afBalance": "102.0000",
+        "productType": "Affiliate",
+        "transactionId": "a-00001-000001-d",
+        "status": "success",
+        "remark": null,
+        "actionBy": "ocenter",
+        "updatedDate": "2024-07-08 23:56:31"
+      },
+      {
+        "merchantId": 1,
+        "memberId": 6,
+        "username": "xxxx0699",
+        "process": "deposit",
+        "wallet": "main",
+        "amount": "1.0000",
+        "bfBalance": "100.0000",
+        "afBalance": "101.0000",
+        "productType": "Rebate",
+        "transactionId": "r-00002-00002-d",
+        "status": "success",
+        "remark": null,
+        "actionBy": "ocenter",
+        "updatedDate": "2024-07-05 05:44:48"
+      },
+      {
+        "merchantId": 1,
+        "memberId": 6,
+        "username": "xxxx0699",
+        "process": "deposit",
+        "wallet": "main",
+        "amount": "100.0000",
+        "bfBalance": "0.0000",
+        "afBalance": "100.0000",
+        "productType": "Bank",
+        "transactionId": "Bank-00003-00003-cw",
+        "status": "success",
+        "remark": "ยกเลิกถอน/WithdrawCancel",
+        "actionBy": "ocenter",
+        "updatedDate": "2024-06-24 16:51:39"
+      },
+      {
+        "merchantId": 1,
+        "memberId": 6,
+        "username": "xxxx0699",
+        "process": "withdraw",
+        "wallet": "main",
+        "amount": "100.0000",
+        "bfBalance": "100.0000",
+        "afBalance": "0.0000",
+        "productType": "Bank",
+        "transactionId": "Bank-xxxx0699-00006-w",
+        "status": "success",
+        "remark": null,
+        "actionBy": "system",
+        "updatedDate": "2024-06-24 16:50:23"
+      },
+      {
+        "merchantId": 1,
+        "memberId": 6,
+        "username": "xxxx0699",
+        "process": "deposit",
+        "wallet": "main",
+        "amount": "10.6500",
+        "bfBalance": "89.3500",
+        "afBalance": "100.0000",
+        "productType": "Credit",
+        "transactionId": "c-000007-000007-d",
+        "status": "success",
+        "remark": "test account",
+        "actionBy": "ocenter",
+        "updatedDate": "2024-06-24 16:46:16"
+      },
+      {
+        "merchantId": 1,
+        "memberId": 60,
+        "username": "xxxx0699",
+        "process": "withdraw",
+        "wallet": "main",
+        "amount": "20.0000",
+        "bfBalance": "120.0000",
+        "afBalance": "100.0000",
+        "productType": "Promotion",
+        "transactionId": "P-xxxx0699-000008-w",
+        "status": "success",
+        "remark": "ยกเลิกโปรโมชั่น/PromotionCancel",
+        "actionBy": "auto",
+        "updatedDate": "2024-05-03 17:15:26"
+      }
+    ],
+    "links": {
+      "first": "https://127.0.0.1/api/member/balance-trancations?page=1",
+      "last": "https://127.0.0.1/api/member/balance-trancations?page=4",
+      "prev": null,
+      "next": "https://127.0.0.1/api/member/balance-trancations?page=2"
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 4,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://127.0.0.1/api/member/balance-trancations?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": "https://127.0.0.1/api/member/balance-trancations?page=2",
+          "label": "2",
+          "active": false
+        },
+        {
+          "url": "https://127.0.0.1/api/member/balance-trancations?page=3",
+          "label": "3",
+          "active": false
+        },
+        {
+          "url": "https://127.0.0.1/api/member/balance-trancations?page=4",
+          "label": "4",
+          "active": false
+        },
+        {
+          "url": "https://127.0.0.1/api/member/balance-trancations?page=2",
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://127.0.0.1/api/member/balance-trancations",
+      "per_page": 20,
+      "to": 20,
+      "total": 67
+    }
+  }
+  ```
 }

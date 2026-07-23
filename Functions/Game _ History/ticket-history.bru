@@ -22,4 +22,74 @@ auth:bearer {
 
 docs {
   api/member/ticket คือ ฟังก์ชั่นสำหรับดึงข้อมูลประวัติการเล่นเกมของสมาชิก
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "username": "0TMCTXXXXXXX",
+        "brand": "PG",
+        "betId": 3367897961,
+        "typeGame": "Game",
+        "id": 8658590,
+        "product": "pg",
+        "gameName": "Mahjong Ways",
+        "betDateTime": "2024-04-19 22:46:26",
+        "settleDateTime": null,
+        "turnover": 0,
+        "bet": 0,
+        "comm": 0,
+        "winlose": 0,
+        "status": "success",
+        "updatedDate": "2024-04-19 22:46:31"
+      },
+      {
+        "username": "0TMCTXXXXXXX",
+        "brand": "PG",
+        "betId": 3367896283,
+        "typeGame": "Game",
+        "id": 8658576,
+        "product": "pg",
+        "gameName": "Mahjong Ways",
+        "betDateTime": "2024-04-19 22:46:23",
+        "settleDateTime": null,
+        "turnover": 0,
+        "bet": 0,
+        "comm": 0,
+        "winlose": 6,
+        "status": "success",
+        "updatedDate": "2024-04-19 22:46:27"
+      }
+    ],
+    "links": {
+      "first": "https://api.mclsm.com/api/member/ticket?page=1",
+      "last": "https://api.mclsm.com/api/member/ticket?page=12",
+      "prev": null,
+      "next": "https://api.mclsm.com/api/member/ticket?page=2"
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://api.mclsm.com/api/member/ticket?page=1",
+          "label": "1",
+          "active": true
+        }
+      ],
+      "path": "https://api.mclsm.com/api/member/ticket",
+      "per_page": 20,
+      "to": 2,
+      "total": 2
+    }
+  }
+  ```
 }

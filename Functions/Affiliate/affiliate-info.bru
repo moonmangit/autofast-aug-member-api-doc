@@ -20,4 +20,37 @@ auth:bearer {
 
 docs {
   api/affiliate\_info คือ ฟังก์ชั่นสำหรับตรวจสอบดูสรุปข้อมูลการเดิมพันของสมาชิกที่ถูกแนะนำภายใต้เมมเบอร์นั้นๆ
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": {
+      "member_id": 1,
+      "username": "xxxxxx6853",
+      "aff_downline_info": [
+        {
+          "id": 2,
+          "member_id": 2,
+          "username": "xxxxxx1922",
+          "register_date": "2023-11-18 18:22:13",
+          "sumBetAmount": 0,
+          "sumTurnover": 0,
+          "sumTotalWinlose": 0,
+          "sumCommAmount": 0
+        },
+        {
+          "id": 4,
+          "member_id": 4,
+          "username": "xxxxxx1188",
+          "register_date": "2023-11-19 12:05:03",
+          "sumBetAmount": 0,
+          "sumTurnover": 0,
+          "sumTotalWinlose": 0,
+          "sumCommAmount": 0
+        }
+      ]
+    }
+  }
+  ```
 }

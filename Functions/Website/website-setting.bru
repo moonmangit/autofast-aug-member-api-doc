@@ -15,4 +15,50 @@ params:query {
 
 docs {
   /api/member/website-settings คือ ฟังก์ชั่นสำหรับดึงข้อมูลการตั้งค่าเว็บไซต์ต่างๆ เช่น theme, layout, popup, ข้อความเชิญชวนหรือประชาสัมพันธ์ต่างๆ เป็นต้น
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": {
+      "name": "subdomain",
+      "line_id": "@LSM99.GREEN",
+      "link_line": "https://line.me/",
+      "link_telegram": "https://t.me/",
+      "link_store": "https://apps.apple.com/us/app/lsm-onestop/",
+      "phone_number": "0811111111",
+      "text_running": "ยินดีต้อนรับเข้าสู่เว็บเกมออนไลน์ อันดับ 1 ฝากถอนอัตโนมัติตลอด 24 ชั่วโมง",
+      "text_alert": "<p><span style=\"color: rgb(230, 0, 0);\"><img src=\"data:image/jpeg;base64,<base64 data omitted>\"></span></p>",
+      "text_friend": "<h4><span style=\"color: rgb(0, 102, 204);\">รวยง่ายๆ กับ LSM99-AUTO</span></h4><h3><span style=\"color: rgb(0, 102, 204);\">แค่แชร์ลิงก์ก็สร้างรายได้</span></h3><p><br></p><blockquote><strong style=\"color: rgb(240, 102, 102);\">แนะนำเพื่อนสร้างรายได้ 10,000 / เดือน</strong></blockquote><p class=\"ql-align-center\"><span style=\"color: rgb(230, 0, 0);\"><img src=\"data:image/jpeg;base64,<base64 data omitted>\"></span></p><p class=\"ql-align-center\"><br></p><p>แนะนำเพื่อนสร้างรายได้ 100,000 / เดือน (แค่คัดลอกลิงก์ไปแชร์ก็ได้เงินแล้ว) ยิ่งแชร์มากยิ่งได้มาก</p><p><br></p><p>ท่านสามารถนำลิงก์ไปโปรโมท โดยแชร์ให้เพื่อนผ่านช่องทาง Social Media ต่างๆ เช่น Facebook,Live,Line Group,Twitter,Instagram ไม่ว่าจะอยู่ที่ไหน จะเป็นใครก็สามาถทำได้ง่ายๆ ยิ่งชวนได้มากเท่าไหร่ รายได้ของท่านก็จะเพิ่มขึ้นอย่างไร้ขีดจำกัด</p><p><br></p><p><br></p><h3><strong style=\"color: rgb(37, 37, 37);\">FAQ</strong></h3><blockquote><strong style=\"color: rgb(0, 102, 204);\">ระบบแนะนำเพื่อนคืออะไร?</strong></blockquote><p><span style=\"color: rgb(37, 37, 37);\">ระบบแนะนำเพื่อน เป็นการส่งลิงก์แนะนำเพื่อนให้กับเพื่อนของท่านเพื่อรับค่าคอมมิชชั่น โดยท่านจะได้รับค่าคอมมิชชั่นจากยอดเล่นของเพื่อนที่แนะนำสูงสุดถึง 0.5%</span></p><p><br></p><p><strong style=\"color: rgb(37, 37, 37);\">โดยค่าคอมมิชชั่นแนะนำเพื่อนมีดังนี้</strong></p><p><span style=\"color: rgb(230, 0, 0);\">• สมาชิกขั้นที่ 1 รับ 0.5%</span></p><p><span style=\"color: rgb(230, 0, 0);\">• สมาชิกขั้นที่ 2 รับ 0.05%</span></p><p><br></p><blockquote><strong style=\"color: rgb(0, 102, 204);\">ค่าคอมมิชชั่นจากยอดเล่นของเพื่อนนับอย่างไร?</strong></blockquote><p><span style=\"color: rgb(37, 37, 37);\">ค่าคอมมิชชั่นจากยอดเล่นของเพื่อนนับตามเกมต่างๆ โดยมีวิธีการนับดังนี้</span></p><p><br></p><p><strong>ตัวอย่าง</strong></p><p><span style=\"background-color: var(--surface-card);\">• สมาชิกขั้นที่ 1 : หากมีสมาชิก 1 ท่านลงเดิมพัน 10,000 บาท ท่านจะได้รับค่าคอมมิชชั่น 50 บาท</span></p><p>• สมาชิกขั้นที่ 2 : หากมีสมาชิก 1 ท่านลงเดิมพัน 10,000 บาท ท่านจะได้รับค่าคอมมิทชั่น 5 บาท</p>",
+      "type_layout": 1,
+      "theme": {
+        "path": "https://mclsm.s3/themes/style2.css"
+      },
+      "file_store": {
+        "name": "store.png",
+        "extension": "png",
+        "size": 560015,
+        "path": "https://mclsm.s3.store.png",
+        "mime": "image/png"
+      },
+      "logo": {
+        "name": "LSM99.png",
+        "extension": "png",
+        "size": 94973,
+        "path": "https://mclsm.s3.logo.png",
+        "mime": "image/png"
+      },
+      "icon": {
+        "name": "logolsm.png",
+        "extension": "png",
+        "size": 400108,
+        "path": "https://mclsm.s3.icon.png",
+        "mime": "image/png"
+      },
+      "css": null,
+      "type_theme": "11",
+      "is_bank_name": 0
+    }
+  }
+  ```
 }

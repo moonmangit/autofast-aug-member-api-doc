@@ -15,4 +15,97 @@ auth:bearer {
 
 docs {
   api/member/auth/user คือ ฟังก์ชั่นสำหรับตรวจสอบข้อมูลต่างๆ และยอดคงเหลือของเมมเบอร์ เช่น เงื่อนไขการฝาก/ถอน, บัญชีธนาคารของสมาชิก, กลุ่มและช่องทางงการตลาดที่สมาชิกอยู่ เป็นต้น โดย token ที่นำมาใช้นั้นเป็น token ที่ได้จากการเข้า auth/login แล้ว
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": {
+      "memberId": 1,
+      "agentId": 1,
+      "marketingId": 1,
+      "marketingChannel": "ช่องทางการตลาด",
+      "memberGroupId": 3,
+      "memberGroupName": "ลูกค้าทั่วไป",
+      "memberGroup": {
+        "id": 3,
+        "merchant_id": 1,
+        "name": "ลูกค้าทั่วไป",
+        "is_default": 0,
+        "is_active": 1,
+        "remark": null,
+        "min_withdraw_amount": "1.0000",
+        "max_withdraw_amount": "500.0000",
+        "limit_withdraw_turnover": "0.0000",
+        "limit_withdraw_times_perday": "10.0000",
+        "limit_withdraw_amount_perday": "1000.0000",
+        "min_first_time_deposit_amount": "1.0000",
+        "max_first_time_deposit_amount": "200.0000",
+        "min_deposit_amount": "2.0000",
+        "max_deposit_amount": "1.0000",
+        "verify_deposit_per_total": "2000.0000",
+        "verify_deposit_per_times": 10,
+        "banks_withdraw": "10",
+        "banks_deposit": "10",
+        "banks_type": 1,
+        "banks_payment": null
+      },
+      "affliateId": null,
+      "reference": "XXXXX3064964",
+      "username": "XXXXX3064964",
+      "creditBalance": 0,
+      "promotionBalance": 0,
+      "memberStatus": "approve",
+      "isOpen": 1,
+      "level": 1,
+      "levelname": {
+        "id": 5,
+        "merchant_id": 6,
+        "name": "Normal x39",
+        "level": "1",
+        "logo": "/icon/Normal",
+        "keep_group_amount": "0.0000",
+        "change_group_amount": "0.0000",
+        "action_by": "System",
+        "created_at": "2023-11-18T10:36:29.000000Z",
+        "updated_at": "2024-01-23T04:04:54.000000Z"
+      },
+      "isAffliate": null,
+      "isPromotion": 0,
+      "fullNameTH": "ชื่อ นามสกุล",
+      "fullNameEN": null,
+      "phoneNumber": "085XXXXXXX",
+      "countryCode": null,
+      "registerIpAddress": "223.205.228.168",
+      "registerDate": "2023-12-14 19:29:05",
+      "lastLoginDateTime": "2024-05-03 11:51:56",
+      "lastLoginIpAddress": "223.205.227.187",
+      "lastLoginLocation": null,
+      "remark": null,
+      "actionBy": "XXXXX3064964",
+      "bank_info": [
+        {
+          "id": 1,
+          "memberId": 1,
+          "bankAccountNo": "XXX254100XXXX",
+          "bankId": 3,
+          "bankCode": "BBL",
+          "bankName": "ธนาคารกรุงเทพ",
+          "bankAccountNameEN": null,
+          "bankAccountNameTH": "ชื่อบัญชี",
+          "actualBankAccountNameEN": null,
+          "actualBankAccountNameTH": null,
+          "bankAccountStatus": "approve",
+          "bankAccountRemark": "",
+          "actionBy": "sys"
+        }
+      ],
+      "createdDate": "2023-12-14 19:29:05",
+      "updatedDate": "2024-05-03 11:51:56"
+    },
+    "meta": {
+      "affiliate_url": "https://affiliateurl.lsmplay.com/register?channel=XXXXX&affiliatecode=1"
+    }
+  }
+  ```
 }

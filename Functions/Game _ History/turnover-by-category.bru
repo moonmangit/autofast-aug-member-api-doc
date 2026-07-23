@@ -30,4 +30,17 @@ docs {
   | startDate | String | Yes | เริ่มจากวันที่ / เวลา |
   | endDate | String | Yes | ถึงวันที่ / เวลา |
   | category | String | Yes | ประเภทเกม (Game, Casino, Sport, Lotto) |
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": {
+      "category": "Game",
+      "betAmount": "2.400",
+      "turnover": "2.400",
+      "winloss": "-2.000"
+    }
+  }
+  ```
 }

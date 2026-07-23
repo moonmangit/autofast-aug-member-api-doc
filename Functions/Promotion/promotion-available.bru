@@ -15,4 +15,163 @@ auth:bearer {
 
 docs {
   api/member/promotion-available คือ ฟังก์ชั่นสำหรับดึงรายชื่อโปรโมชั่นที่มีเงื่อนไขตรงกับเมมเบอร์ที่สามารถรับได้ในขณะนั้น
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "id": 76,
+        "merchantId": 1,
+        "typeName": "Auto",
+        "name": "โปรโมชั่นรับโชคตรุษจีน เปิดปุ๊บรับโบนัสทันทีสูงสุดถึง 100",
+        "is_active": 1,
+        "memberGroupId": [
+          3,
+          1
+        ],
+        "startDate": "2024-07-01 16:44:29",
+        "endDate": "2024-12-31 16:05:53",
+        "statusReceive": 200,
+        "messageReceive": "Promotion is can receive",
+        "min_credit": 0,
+        "message": "โปรโมชั่นรับโชคตรุษจีน เปิดปุ๊บรับโบนัสทันทีสูงสุดถึง 100",
+        "promotionText": "<p>โปรโมชั่นรับโชคตรุษจีน เปิดปุ๊บรับโบนัสทันทีสูงสุดถึง 100</p>",
+        "imgUrl": null,
+        "tags": [
+          {
+            "id": 5,
+            "slug": "new",
+            "name": "new",
+            "name_th": "ใหม่",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          },
+          {
+            "id": 6,
+            "slug": "hot",
+            "name": "hot",
+            "name_th": "ยอดนิยม",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          }
+        ],
+        "iscallapi": true
+      },
+      {
+        "id": 58,
+        "merchantId": 1,
+        "typeName": "Auto",
+        "name": "นาทีทองแจกฟรี 100บาท",
+        "is_active": 1,
+        "memberGroupId": [
+          3,
+          31,
+          1,
+          33
+        ],
+        "startDate": "2024-04-11 23:06:46",
+        "endDate": "2024-08-31 11:00:17",
+        "statusReceive": 6,
+        "messageReceive": "Promotion is not in period",
+        "min_credit": 0,
+        "message": "มามารับฟรี",
+        "promotionText": "<p>รับฟรี 100 บาท  12.13  นาทีทอง </p>",
+        "imgUrl": {
+          "name": "KHC3pyE16TwCThdEE4CRDbqTwnQnJmkUvpsCIpY7.jpg",
+          "extension": "jpg",
+          "size": 212319,
+          "path": "https://mclsm.s3.ap-southeast-1.amazonaws.com/promotion_file_image/3lPWS4nELfPvZzCbQxskAekqH4aEBHfygSqPWKYU.jpg",
+          "mime": "image/jpeg",
+          "created_by": "ocenter",
+          "updated_by": null
+        },
+        "tags": [
+          {
+            "id": 1,
+            "slug": "game",
+            "name": "game",
+            "name_th": "เกม",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          },
+          {
+            "id": 2,
+            "slug": "casino",
+            "name": "casino",
+            "name_th": "คาสิโน",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          },
+          {
+            "id": 3,
+            "slug": "sport",
+            "name": "sport",
+            "name_th": "กีฬา",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          },
+          {
+            "id": 4,
+            "slug": "lotto",
+            "name": "lotto",
+            "name_th": "หวย",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          },
+          {
+            "id": 5,
+            "slug": "new",
+            "name": "new",
+            "name_th": "ใหม่",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          },
+          {
+            "id": 6,
+            "slug": "hot",
+            "name": "hot",
+            "name_th": "ยอดนิยม",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          }
+        ],
+        "iscallapi": false
+      }
+    ],
+    "links": {
+      "first": "https://127.0.0.1/promotion-available?page=1",
+      "last": "https://127.0.0.1/promotion-available?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://127.0.0.1/promotion-available?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://127.0.0.1/promotion-available",
+      "per_page": 30,
+      "to": 2,
+      "total": 2
+    }
+  }
+  ```
 }

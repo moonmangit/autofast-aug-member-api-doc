@@ -15,4 +15,29 @@ auth:bearer {
 
 docs {
   api/member/wallet คือ ฟังก์ชั่นสำหรับตรวจสอบเงื่อนไขการทำรายการของกระเป๋าเงินย่อยต่างๆ เช่น รายได้จากเงินคืน, รายได้จากแนะนำเพื่อน เป็นต้น
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "status": "success",
+    "message": "",
+    "data": {
+      "affiliate": {
+        "setting": {
+          "withdrawMinPerTimes": "1000.0000",
+          "withdrawWaitApprove": 1
+        },
+        "pending": null
+      },
+      "rebate": {
+        "setting": {
+          "withdrawMinPerTimes": "1.00",
+          "withdrawWaitApprove": 1
+        },
+        "pending": null
+      }
+    }
+  }
+  ```
 }

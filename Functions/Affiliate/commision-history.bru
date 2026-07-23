@@ -23,4 +23,57 @@ auth:bearer {
 
 docs {
   ประวัติรายการธุรกรรมของกระเป๋าชวนเพื่อน Affiliate (referral) ของสมาชิก
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "current_page": 1,
+    "data": [
+      {
+        "report_timeF": "2024-09-09 11:42:07",
+        "amount": "-1.0000",
+        "beforeBalance": "5.0000",
+        "afterBalance": "4.0000",
+        "status": "success",
+        "affiliate_type": "withdraw"
+      },
+      {
+        "report_timeF": "2024-09-07 17:33:44",
+        "amount": "-1.0000",
+        "beforeBalance": "1.0000",
+        "afterBalance": "0.0000",
+        "status": "success",
+        "affiliate_type": "withdraw"
+      }
+    ],
+    "first_page_url": "https://affiliate.service.mclsm.com/api/member/commision-history?page=1",
+    "from": 1,
+    "last_page": 1,
+    "last_page_url": "https://affiliate.service.mclsm.com/api/member/commision-history?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "active": false
+      },
+      {
+        "url": "https://affiliate.service.mclsm.com/api/member/commision-history?page=1",
+        "label": "1",
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://affiliate.service.mclsm.com/api/member/commision-history",
+    "per_page": 20,
+    "prev_page_url": null,
+    "to": 6,
+    "total": 6
+  }
+  ```
 }

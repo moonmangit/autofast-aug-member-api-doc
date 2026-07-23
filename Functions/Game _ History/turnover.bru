@@ -36,4 +36,40 @@ docs {
   | brand | String | Optional | รหัสค่ายเกม |
   | limit | Number | Optional | จำนวนข้อมูลที่ส่งกลับ |
   | offset | Number | Optional | จำนวนข้อมูลที่ต้องการข้าม |
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "billId": "554856468",
+        "brand": "jili",
+        "code": "jili",
+        "betTime": "2024-08-13 21:40:02",
+        "settleTime": "2024-08-13T14:40:03.000000Z",
+        "status": "completed",
+        "betAmount": "1.200",
+        "turnover": "1.200",
+        "winloss": "-1.200"
+      },
+      {
+        "billId": "554856558",
+        "brand": "jili",
+        "code": "jili",
+        "betTime": "2024-08-13 21:40:04",
+        "settleTime": "2024-08-13T14:40:06.000000Z",
+        "status": "completed",
+        "betAmount": "1.200",
+        "turnover": "1.200",
+        "winloss": "-0.800"
+      }
+    ],
+    "summary": {
+      "betAmount": 2.4,
+      "turnover": 2.4,
+      "winloss": -2
+    }
+  }
+  ```
 }

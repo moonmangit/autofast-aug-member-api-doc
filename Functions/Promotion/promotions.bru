@@ -15,4 +15,159 @@ auth:bearer {
 
 docs {
   api/member/promotions คือ ฟังก์ชั่นสำหรับดึงข้อมูลโปรโมชั่นทั้งหมดที่อยู่ในกลุ่มสมาชิกของเมมเบอร์
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "id": 64,
+        "merchantId": 1,
+        "typeName": "Manual",
+        "name": "ชื่อโปรโมชั่น",
+        "is_active": 1,
+        "memberGroupId": [
+          3
+        ],
+        "startDate": "2024-04-12 15:27:59",
+        "endDate": "2024-07-01 15:27:59",
+        "statusReceive": 200,
+        "messageReceive": "Promotion is can receive",
+        "min_credit": 1,
+        "message": "มาเลย",
+        "promotionText": "<p>มาเลย</p>",
+        "imgUrl": {
+          "name": "lJ7qqfnARLTkYYfdTlAXsPpr32UJbEQ7mgOo4X0s.jpg",
+          "extension": "jpg",
+          "size": 215653,
+          "path": "https://mclsm.s3.ap-southeast-1.amazonaws.com/promotion_file_image/UUzI3lnP3j7pCD9RLl6zs5pxFkp8Xx3IqHBSEnlb.jpg",
+          "mime": "image/jpeg",
+          "created_by": "ocenter",
+          "updated_by": null
+        },
+        "tags": [
+          {
+            "id": 1,
+            "slug": "game",
+            "name": "game",
+            "name_th": "เกม",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          }
+        ],
+        "iscallapi": false
+      },
+      {
+        "id": 57,
+        "merchantId": 1,
+        "typeName": "Auto",
+        "name": "โปรโมชั่นยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงสด 1000 บาท",
+        "is_active": 1,
+        "memberGroupId": [
+          3,
+          31
+        ],
+        "startDate": "2024-01-24 10:16:07",
+        "endDate": "2024-05-31 20:19:59",
+        "statusReceive": 200,
+        "messageReceive": "Promotion is can receive",
+        "min_credit": 100,
+        "message": "ยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงุสด 1000 บาท",
+        "promotionText": "<p class=\"ql-align-right\">โปรโมชั่นยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงุสด 1000 บาท</p><p><br></p><p>1. ฝากขั้นต่ำ 100 บาทขึ้นไป</p><p>2. รับสิทธิ์ได้ 1 ครั้ง เฉพาะยอดฝากแรกของวัน</p><p>3. มียอดเล่น 5 เท่า ขึ้นไปของยอดฝากครั้งแรกรวมโบนัส&nbsp;</p><p><span style=\"color: rgb(230, 0, 0);\">( สมาชิกต้องกดมือเท่านั้น ห้ามซื้อฟรีสปิน )</span></p><p>4. เมื่อสมาชิกทำเทิร์นครบตามเงื่อนไข สมาชิกต้องบันทึกภาพยอดเทิร์นเพื่อส่งมาให้ทางเราตรวจสอบ</p><p><span style=\"background-color: rgba(255, 255, 255, 0.05);\">5. หากไม่เป็นตามเงื่อนไขที่กำหนด ทางเว็บจะขอยึดโบนัสที่เติมให้ลูกค้าคืนเท่านั้น</span></p><p><br></p><p>ตัวอย่างเช่น</p><p>ฝาก 100 รับ 120 บาท สมาชิกต้องมียอดเล่น 600 ขึ้นไป ถึงจะถอนได้</p>",
+        "imgUrl": {
+          "name": "lJ7qqfnARLTkYYfdTlAXsPpr32UJbEQ7mgOo4X0s.jpg",
+          "extension": "jpg",
+          "size": 215653,
+          "path": "https://mclsm.s3.ap-southeast-1.amazonaws.com/promotion_file_image/z5cHIAQFT0CpLKsxH9MOLtd3S74qHlMtAUQiRcwQ.jpg",
+          "mime": "image/jpeg",
+          "created_by": "ocenter",
+          "updated_by": null
+        },
+        "tags": [
+          {
+            "id": 1,
+            "slug": "game",
+            "name": "game",
+            "name_th": "เกม",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          }
+        ],
+        "iscallapi": false
+      },
+      {
+        "id": 4,
+        "merchantId": 1,
+        "typeName": "Manual",
+        "name": "ทดสอบโปรเเมนนวล",
+        "is_active": 1,
+        "memberGroupId": [
+          1,
+          3,
+          31
+        ],
+        "startDate": "2023-11-19 18:07:27",
+        "endDate": "2024-06-30 16:25:56",
+        "statusReceive": 200,
+        "messageReceive": "Promotion is can receive",
+        "min_credit": 0,
+        "message": "รับโปรโมชั่นแมนนวล",
+        "promotionText": "<p>รับโปรโมชั่นแมนนวล</p>",
+        "imgUrl": {
+          "name": "KHC3pyE16TwCThdEE4CRDbqTwnQnJmkUvpsCIpY7.jpg",
+          "extension": "jpg",
+          "size": 212319,
+          "path": "https://mclsm.s3.ap-southeast-1.amazonaws.com/promotion_file_image/vDyvrK2EFQA3pzxu8DSRPKzOYLH5WUYahTfeUeN5.jpg",
+          "mime": "image/jpeg",
+          "created_by": "ocenter",
+          "updated_by": null
+        },
+        "tags": [
+          {
+            "id": 5,
+            "slug": "new",
+            "name": "new",
+            "name_th": "ใหม่",
+            "created_at": "2023-08-16T18:40:26.000000Z",
+            "updated_at": "2023-08-16T18:40:26.000000Z"
+          }
+        ],
+        "iscallapi": false
+      }
+    ],
+    "links": {
+      "first": "https://promotion.service.mclsm.com/api/member/promotions?page=1",
+      "last": "https://promotion.service.mclsm.com/api/member/promotions?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://promotion.service.mclsm.com/api/member/promotions?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://promotion.service.mclsm.com/api/member/promotions",
+      "per_page": 30,
+      "to": 3,
+      "total": 3
+    }
+  }
+  ```
 }

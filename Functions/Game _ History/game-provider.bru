@@ -21,4 +21,111 @@ docs {
   | Parameter | Type | Required | Description |
   | --- | --- | --- | --- |
   | type | String | Optional | หากต้องการดึงรายชื่อเกมก่อน login ให้ส่งพารามิเตอร์ type = login |
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "id": 60,
+        "code": "blackants",
+        "display_order": 0,
+        "status": "Active",
+        "maintenance": 0,
+        "name": "BlackAnts",
+        "properties": {
+          "image_url": "https://lsm2022-new.s3.ap-southeast-1.amazonaws.com/product_test/main/mn1714381978.png",
+          "image_custom": null
+        },
+        "games": [
+          {
+            "id": 2986,
+            "code": "blackants",
+            "name": "BlackAnts",
+            "display_order": 0,
+            "status": "Open",
+            "properties": {
+              "image_url": "https://lsm2022-new.s3.ap-southeast-1.amazonaws.com/product_test/main/mn1714382127.png"
+            },
+            "tags": [
+              {
+                "slug": "new",
+                "name": "new"
+              }
+            ],
+            "tagMenus": [
+              {
+                "slug": "trading",
+                "name": "Trading"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "slug": "game",
+            "name": "Game"
+          }
+        ],
+        "tagMenus": [
+          {
+            "slug": "trading",
+            "name": "Trading"
+          }
+        ],
+        "isImageCustom": false
+      },
+      {
+        "id": 59,
+        "code": "btgaming",
+        "display_order": 3,
+        "status": "Active",
+        "maintenance": 0,
+        "name": "BT Gaming",
+        "properties": {
+          "image_url": "https://lsm2022-new.s3.ap-southeast-1.amazonaws.com/product_test/main/mn1711458733.png",
+          "image_custom": null
+        },
+        "games": [
+          {
+            "id": 2838,
+            "code": "btgaming",
+            "name": "BT Gaming",
+            "display_order": 0,
+            "status": "Open",
+            "properties": {
+              "image_url": "https://lsm2022-new.s3.ap-southeast-1.amazonaws.com/product_test/main/mn1712656022.png"
+            },
+            "tags": [
+              {
+                "slug": "new",
+                "name": "new"
+              }
+            ],
+            "tagMenus": [
+              {
+                "slug": "slot",
+                "name": "slot"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "slug": "game",
+            "name": "Game"
+          }
+        ],
+        "tagMenus": [
+          {
+            "slug": "slot",
+            "name": "Slot"
+          }
+        ],
+        "isImageCustom": false
+      }
+    ]
+  }
+  ```
 }

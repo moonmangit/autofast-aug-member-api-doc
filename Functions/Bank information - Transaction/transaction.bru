@@ -15,4 +15,37 @@ auth:bearer {
 
 docs {
   api/member/depositwithdraw คือ ฟังก์ชั่นสำหรับดูข้อมูลรายการฝาก / ถอน ของสมาชิก
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "memberId": 1,
+        "method": "witdraw",
+        "amount": "100.0000",
+        "status": "cancel",
+        "bfBalance": 0,
+        "afBalance": 0,
+        "transactionTime": "2024-05-03 14:32:21",
+        "accountNumber": "xxxxxx0035",
+        "accountCode": "KBANK",
+        "channel": "Bank"
+      },
+      {
+        "memberId": 1,
+        "method": "deposit",
+        "amount": "1.0000",
+        "status": "success",
+        "bfBalance": 0,
+        "afBalance": 0,
+        "transactionTime": "2024-02-03 22:54:07",
+        "accountNumber": "xxxxxx-",
+        "accountCode": null,
+        "channel": "Payment geteway"
+      }
+    ]
+  }
+  ```
 }

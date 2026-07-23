@@ -12,3 +12,55 @@ get {
 auth:bearer {
   token: {{token}}
 }
+
+docs {
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "memberId": 72248,
+        "method": "withdraw",
+        "amount": "1.0000",
+        "status": "pending",
+        "transactionTime": "2025-06-09 14:10:20",
+        "channel": "Affiliate",
+        "remark": null
+      }
+    ],
+    "links": {
+      "first": "https://api.mclsm.com/api/member/pendingaffiliate?page=1",
+      "last": "https://api.mclsm.com/api/member/pendingaffiliate?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://api.mclsm.com/api/member/pendingaffiliate?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://api.mclsm.com/api/member/pendingaffiliate",
+      "per_page": 100,
+      "to": 1,
+      "total": 1
+    }
+  }
+  ```
+}

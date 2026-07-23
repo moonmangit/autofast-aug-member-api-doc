@@ -18,3 +18,27 @@ headers {
 auth:bearer {
   token: {{token}}
 }
+
+docs {
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "memberId": 72266,
+        "method": "withdraw",
+        "amount": "1.0000",
+        "status": "pending",
+        "bfBalance": 0,
+        "afBalance": 0,
+        "transactionTime": "2025-05-16 11:09:45",
+        "accountNumber": "xxxxxx2145",
+        "accountCode": null,
+        "channel": "Bank",
+        "remark": null
+      }
+    ]
+  }
+  ```
+}
