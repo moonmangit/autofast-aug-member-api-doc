@@ -1,0 +1,33 @@
+meta {
+  name: receive-bonus-minigame
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{promotion_mclsmURL}}/api/game/bonus
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "username": "xxxxxx00699",
+      "gameId": "xxxxxx00699-76-66bb6f3917041",
+      "selectStep": {
+          "bonus": 7
+      }
+  }
+}
+
+docs {
+  api/game/bonus คือ ฟังก์ชั่นสำหรับรับโบนัสของมินิเกม
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | username | String | Yes | ชื่อผู้ใช้งาน |
+  | gameId | String | Yes | ข้อมูลที่ใช้สำหรับตรวจสอบการรับโปรโมชั่นของสมาชิก ประกอบด้วย username-promotionId-gameId |
+  | selectStep | object | Yes | พารามิเตอร์หรือข้อมูลสำหรับจ่ายโบนัส |
+}

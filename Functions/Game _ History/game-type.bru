@@ -1,0 +1,18 @@
+meta {
+  name: game-type
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{mclsmURL}}/api/member/game-type
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  ข้อมูลประเภทเกม
+}

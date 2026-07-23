@@ -1,0 +1,45 @@
+meta {
+  name: deposit
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{payment_mclsmURL}}/api/member/deposit
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "amount" : 100,
+      "bank_acc_name" : "ชื่อบัญชี",
+      "bank_code" : "BBL",
+      "bank_no" : "XXXXXX2510",
+      "member_id" : 1,
+      "provider" : "LuckyThb",
+      "provider_id" : 14,
+      "username" : "0TMCTXXXXXX"
+  }
+}
+
+docs {
+  api/member/deposit คือ ฟังก์ชั่นสำหรับเมมเบอร์ขอฝากเงินผ่าน payment gateway ของระบบ เพื่อเติมเครดิตเล่นเกม
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | amount | Number | Yes | จำนวนเงินที่ต้องการฝากเข้าระบบ (ขั้นต่ำ 100 บาท) |
+  | bank\_acc\_name | String | Yes | ชื่อบัญชีธนาคารของสมาชิก |
+  | bank\_code | Number | Yes | รหัสธนาคารของสมาชิก |
+  | bank\_no | String | Yes | หมายเลขบัญชีธนาคารของสมาชิก |
+  | member\_id | Number | Yes | รหัสสมาชิกในระบบ MCLSM |
+  | provider | String | Yes | ผู้ให้บบริการ payment gateway |
+  | provider\_id | Number | Yes | รหัสผู้ให้บบริการ payment gateway |
+  | username | String | Yes | ชื่อสมาชิกในระบบ MCLSM |
+}

@@ -1,0 +1,23 @@
+meta {
+  name: affiliate-overview
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{affiliate_mclsmURL}}/api/affiliate_overview?report_date=2024-05-06&user=60
+  auth: bearer
+}
+
+params:query {
+  report_date: 2024-05-06
+  user: 60
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/affiliate\_overview คือ ฟังก์ชั่นสำหรับตรวจสอบยอดรายได้จากเงินคืนของสมาชิกที่ยังไม่ได้ถอนออกไปยังกระเป๋าเงินหลัก
+}

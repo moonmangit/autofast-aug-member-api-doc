@@ -1,0 +1,18 @@
+meta {
+  name: promotion-transactions
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{promotion_mclsmURL}}/api/member/promotion-transactions
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/promotion-transactions คือ ฟังก์ชั่นสำหรับดูประวัติการรับโปรโมชั่นของเมมเบอร์
+}

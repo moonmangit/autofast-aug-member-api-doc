@@ -1,0 +1,18 @@
+meta {
+  name: wallet
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{mclsmURL}}/api/member/wallet
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/wallet คือ ฟังก์ชั่นสำหรับตรวจสอบเงื่อนไขการทำรายการของกระเป๋าเงินย่อยต่างๆ เช่น รายได้จากเงินคืน, รายได้จากแนะนำเพื่อน เป็นต้น
+}

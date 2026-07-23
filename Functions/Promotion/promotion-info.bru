@@ -1,0 +1,18 @@
+meta {
+  name: promotion-info
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{promotion_mclsmURL}}/api/member/promotion-info
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/promotion-info คือ ฟังก์ชั่นสำหรับตรวจสอบข้อมูลโปรโมชั่นที่เมมเบอร์กำลังทำภารกิจอยู่ เช่น ยอดเทิร์นโอเวอร์ทำครบแล้วหรือยัง เป็นต้น
+}

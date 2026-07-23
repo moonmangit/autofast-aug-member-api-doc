@@ -1,0 +1,74 @@
+meta {
+  name: check-register
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{mclsmURL}}/api/member/check-register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "bank_id": 3,
+      "bank_no": "8596321406",
+      "channel": null,
+      "code": null,
+      "email": null,
+      "full_name_th": "Napa T",
+      "login_username": null,
+      "otp": "",
+      "partner_code": null,
+      "password": "1234567890",
+      "phone_number": "0913834509",
+      "sub_domain": "otmct"
+  }
+}
+
+docs {
+  /api/member/check-register คือ ฟังก์ชันตรวจสอบว่าผู้ใช้งานควร**สมัครสมาชิกด้วย OTP (One-Time Password)** หรือสามารถ**สมัครสมาชิกโดยตรง**
+
+  ![](https://content.pstmn.io/57e77fe2-d0a6-4f2a-8f1b-c223147ed6f8/aW1hZ2UucG5n)
+
+  **Response**
+
+  **1. กรณีที่ไม่พบ Agent (Agent not found)**
+
+  - **HTTP Status Code**: 404
+  - **Response Body**:
+
+  json
+
+  {
+
+    "message": "Agent not found."
+
+  }
+
+  **2. กรณีที่ Agent มีการเปิดใช้งาน OTP (is\_otp\_register == 1)**
+
+  - **HTTP Status Code**: 200
+  - **Response Body**:
+
+  json
+
+  {
+
+    "is\_otp\_register": 1,
+
+    "expires\_in": 2,  // 2 นาที
+
+    "expires\_at": "2025-01-23 12:34:56", // วันที่และเวลาที่ OTP หมดอายุ
+
+    "message": "OTP sent successfully."
+
+  }
+
+  - ส่ง OTP ให้กับเบอร์โทรศัพท์
+
+  **3. กรณีที่ Agent ไม่เปิดใช้งาน OTP**
+
+  - ในกรณีนี้ ฟังก์ชันจะเรียกไปที่ $this->register($request) เพื่อให้ทำงานสมัครสมาชิกต่อ ซึ่งจะส่งผลลัพธ์ตามการทำงานของฟังก์ชัน register
+}

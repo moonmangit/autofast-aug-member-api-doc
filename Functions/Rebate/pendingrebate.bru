@@ -1,0 +1,14 @@
+meta {
+  name: pendingrebate
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{mclsmURL}}/api/member/pendingrebate
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

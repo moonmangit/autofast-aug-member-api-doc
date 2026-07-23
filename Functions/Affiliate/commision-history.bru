@@ -1,0 +1,26 @@
+meta {
+  name: commision-history
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{affiliate_mclsmURL}}/api/member/commision-history?dateF=2024-05-01&dateT=2024-11-15&page=1&perPage=20&memberId=262016
+  auth: bearer
+}
+
+params:query {
+  dateF: 2024-05-01
+  dateT: 2024-11-15
+  page: 1
+  perPage: 20
+  memberId: 262016
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  ประวัติรายการธุรกรรมของกระเป๋าชวนเพื่อน Affiliate (referral) ของสมาชิก
+}

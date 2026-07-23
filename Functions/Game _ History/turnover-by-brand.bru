@@ -1,0 +1,36 @@
+meta {
+  name: turnover-by-brand
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{promotion_mclsmURL}}/api/member/turnover-by-brand
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "memberId": 60,
+      "startDate": "2024-08-13 00:00:00",
+      "endDate": "2024-08-14 23:59:59",
+      "brands": [
+  	    "pg",
+  	    "jili"
+      ]
+  }
+}
+
+docs {
+  **api/member/turnover-by-brand** คือ ฟังก์ชั่นสำหรับดูยอดเทิร์นโอเวอร์ของสมาชิกตามค่ายเกม
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | memberId | String | Yes | รหัสสมาชิก |
+  | startDate | String | Yes | เริ่มจากวันที่ / เวลา |
+  | endDate | String | Yes | ถึงวันที่ / เวลา |
+  | brands | Object | Yes | รหัสค่ายเกม |
+}

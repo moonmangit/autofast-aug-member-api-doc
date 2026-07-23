@@ -1,0 +1,26 @@
+meta {
+  name: downline-report
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{affiliate_mclsmURL}}/api/member/downline-report?dateF=2024-05-01&dateT=2024-10-15&page=1&perPage=20&username_downline=0TMCT6817810
+  auth: bearer
+}
+
+params:query {
+  dateF: 2024-05-01
+  dateT: 2024-10-15
+  page: 1
+  perPage: 20
+  username_downline: 0TMCT6817810
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  รายงานสรุปรายได้, Turnover, ยอดฝากรวม และยอดถอนรวม ของสมาชิกสายล่างรายบุคคล
+}

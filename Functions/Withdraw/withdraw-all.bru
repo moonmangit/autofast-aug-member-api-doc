@@ -1,0 +1,30 @@
+meta {
+  name: withdraw-all
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{mclsmURL}}/api/member/withdraw-all
+  body: multipartForm
+  auth: inherit
+}
+
+headers {
+  accept: */*
+}
+
+body:multipart-form {
+  amount: 100
+  bank_acc_name: devops01
+  bank_code: KBANK
+  bank_no: 12345621453
+  member_id: 2772557
+  remark: -
+  request_bank_account_no: 12345621453
+  request_bank_id: 8
+}
+
+docs {
+  เส้นการถอน เส้นเดียวจะวิ่งไปทั้งฝั่ง bank,Payment ตามที่เรตั้งค่าในกลุ่มสมาชิก
+}

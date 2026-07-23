@@ -1,0 +1,18 @@
+meta {
+  name: payment-gateway-list
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{payment_mclsmURL}}/api/member/provider-list/{{merchantId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  /api/member/provider-list/{{merchantId}} คือ ฟังก์ชั่นสำหรับดึงข้อมูลบัญชีเพย์เมนท์เกตเวย์ของระบบ ที่เมมเบอร์สามารถใช้ฝากเงินเข้า หรือถอนเงินออกได้
+}

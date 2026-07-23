@@ -1,0 +1,18 @@
+meta {
+  name: system-bankaccount-info
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{mclsmURL}}/api/member/bankaccount_info
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  /api/member/bankaccount\_info คือ ฟังก์ชั่นสำหรับดึงข้อมูลบัญชีธนาคารของระบบ ที่เมมเบอร์สามารถใช้ฝากเงินเข้าได้ (บัญชีของเอเย่นต์สำหรับให้สมาชิกโอนฝากเงินเพื่อใช้ในการเล่นเกม)
+}

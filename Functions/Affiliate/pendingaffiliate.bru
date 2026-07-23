@@ -1,0 +1,14 @@
+meta {
+  name: pendingaffiliate
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{mclsmURL}}/api/member/pendingaffiliate
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

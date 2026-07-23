@@ -1,0 +1,33 @@
+meta {
+  name: promotion-select
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{promotion_mclsmURL}}/api/member/promotion-select
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "balance_amount" : 100,
+      "promotion_id" : 57
+  }
+}
+
+docs {
+  api/member/promotion-select คือ ฟังก์ชั่นสำหรับเมมเบอร์เลือกรับโปรโมชั่นที่ต้องการ
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | balance\_amount | Number | Yes | จำนวนเงินก่อนรับโปรโมชั่น |
+  | promotion\_id | Number | Yes | รหัสโปรโมชั่นที่ต้องการรับ |
+}

@@ -1,0 +1,27 @@
+meta {
+  name: tickets
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{report_mclsmURL}}/api/member/tickets?page=1&perPage=20&dateF=2024-11-01&dateT=2024-11-30&gameType=game&provider=fastspin
+  auth: bearer
+}
+
+params:query {
+  page: 1
+  perPage: 20
+  dateF: 2024-11-01
+  dateT: 2024-11-30
+  gameType: game
+  provider: fastspin
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  ข้อมูลยอดรวม Game History
+}

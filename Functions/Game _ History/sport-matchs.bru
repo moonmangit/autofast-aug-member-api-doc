@@ -1,0 +1,29 @@
+meta {
+  name: sport-matchs
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{lsmsportURL}}/getmatchs?sport_type_id=1
+  auth: inherit
+}
+
+params:query {
+  sport_type_id: 1
+}
+
+docs {
+  getmatchs คือฟังก์ชั่นสำหรับดึงข้อมูลคู่แข่งขันจาก SPORT LSM
+
+  ประเภทของ sport\_type มีดังนี้
+
+  | Id | Sport Type |
+  | --- | --- |
+  | 1 | soccer |
+  | 2 | basketball |
+  | 6 | snooker |
+  | 35 | cockfight |
+  | 44 | Muay |
+  | 10035 | bullfight |
+}

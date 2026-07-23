@@ -1,0 +1,14 @@
+meta {
+  name: banks
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{mclsmURL}}/api/member/banks
+  auth: inherit
+}
+
+docs {
+  api/member/banks คือ ฟังก์ชั่นสำหรับลิสต์รายชื่อและข้อมูลธนาคารต่างๆ ที่มีอยู่ในระบบ เช่น ชื่อธนาคาร, ชื่อย่อของธนาคาร, โลโก้ธนาคาร เป็นต้น
+}

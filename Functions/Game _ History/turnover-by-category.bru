@@ -1,0 +1,33 @@
+meta {
+  name: turnover-by-category
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{promotion_mclsmURL}}/api/member/turnover-by-category
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "memberId": 60,
+      "startDate": "2024-08-13 00:00:00",
+      "endDate": "2024-08-13 23:59:59",
+      "category": "Game"
+  }
+}
+
+docs {
+  **api/member/turnover-by-category** คือ ฟังก์ชั่นสำหรับดูยอดเทิร์นโอเวอร์ของสมาชิกตามประเภทเกม
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | memberId | String | Yes | รหัสสมาชิก |
+  | startDate | String | Yes | เริ่มจากวันที่ / เวลา |
+  | endDate | String | Yes | ถึงวันที่ / เวลา |
+  | category | String | Yes | ประเภทเกม (Game, Casino, Sport, Lotto) |
+}

@@ -1,0 +1,18 @@
+meta {
+  name: website-setting
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{mclsmURL}}/api/member/website-settings?sub_domain=otmct1
+  auth: none
+}
+
+params:query {
+  sub_domain: otmct1
+}
+
+docs {
+  /api/member/website-settings คือ ฟังก์ชั่นสำหรับดึงข้อมูลการตั้งค่าเว็บไซต์ต่างๆ เช่น theme, layout, popup, ข้อความเชิญชวนหรือประชาสัมพันธ์ต่างๆ เป็นต้น
+}

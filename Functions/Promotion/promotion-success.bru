@@ -1,0 +1,23 @@
+meta {
+  name: promotion-success
+  type: http
+  seq: 8
+}
+
+post {
+  url: https://promotion.service.mclsm.com/api/member/promotion-success
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {"promotion_id":76,"transaction_id":42706}
+}
+
+docs {
+  api/member/promotion-success คือ ฟังก์ชั่นสำหรับรับโปรโมชั่นเมื่อเมมเบอร์ทำภารกิจสำเร็จแล้ว
+}
