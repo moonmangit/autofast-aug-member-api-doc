@@ -23,4 +23,49 @@ auth:bearer {
 
 docs {
   ประวัติรายการธุรกรรมของกระเป๋ า Commission (Rebate) ของสมาชิก
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "current_page": 1,
+    "data": [
+      {
+        "report_timeF": "2024-10-06 04:00:02",
+        "amount": "0.0632",
+        "beforeBalance": "33.5200",
+        "afterBalance": "33.5832",
+        "status": "success",
+        "rebate_type": "turnover"
+      }
+    ],
+    "first_page_url": "https://rebate.service.mclsm.com/api/member/commision-history?page=1",
+    "from": 1,
+    "last_page": 1,
+    "last_page_url": "https://rebate.service.mclsm.com/api/member/commision-history?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "active": false
+      },
+      {
+        "url": "https://rebate.service.mclsm.com/api/member/commision-history?page=1",
+        "label": "1",
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://rebate.service.mclsm.com/api/member/commision-history",
+    "per_page": 20,
+    "prev_page_url": null,
+    "to": 1,
+    "total": 1
+  }
+  ```
 }

@@ -15,4 +15,16 @@ auth:bearer {
 
 docs {
   api/member/withdraw-info คือ ฟังก์ชั่นสำหรับตรวจสอบยอดเทิร์นโอเวอร์คงเหลือที่เมมเบอร์ต้องทำให้สำเร็จก่อนถอนเงิน
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "status": "success",
+    "data": {
+      "memberId": 60,
+      "turnover_remain": 0
+    }
+  }
+  ```
 }

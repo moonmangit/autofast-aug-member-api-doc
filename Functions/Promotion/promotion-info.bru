@@ -15,4 +15,31 @@ auth:bearer {
 
 docs {
   api/member/promotion-info คือ ฟังก์ชั่นสำหรับตรวจสอบข้อมูลโปรโมชั่นที่เมมเบอร์กำลังทำภารกิจอยู่ เช่น ยอดเทิร์นโอเวอร์ทำครบแล้วหรือยัง เป็นต้น
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "status": "success",
+    "code": "",
+    "message": "",
+    "data": {
+      "transaction_id": 17577,
+      "promotionId": 57,
+      "promotionName": "โปรโมชั่นยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงสด 1000 บาท",
+      "missionLimitAmount": "120.00",
+      "missionCumulativeAmount": "0.00",
+      "missionExpiredDate": "2024-05-06 12:52:05",
+      "missionStatus": "0",
+      "updateAt": "2024-05-05T05:52:06.000000Z",
+      "productTarget": "{\"isAll\":true,\"data\":[{\"type\":\"Sport\"},{\"type\":\"Casino\"},{\"type\":\"Game\"},{\"type\":\"Lotto\"}]}",
+      "message": "ยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงุสด 1000 บาท",
+      "promotionText": "<p class=\"ql-align-right\">โปรโมชั่นยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงุสด 1000 บาท</p><p><br></p><p>1. ฝากขั้นต่ำ 100 บาทขึ้นไป</p><p>2. รับสิทธิ์ได้ 1 ครั้ง เฉพาะยอดฝากแรกของวัน</p><p>3. มียอดเล่น 5 เท่า ขึ้นไปของยอดฝากครั้งแรกรวมโบนัส&nbsp;</p><p><span style=\"color: rgb(230, 0, 0);\">( สมาชิกต้องกดมือเท่านั้น ห้ามซื้อฟรีสปิน )</span></p><p>4. เมื่อสมาชิกทำเทิร์นครบตามเงื่อนไข สมาชิกต้องบันทึกภาพยอดเทิร์นเพื่อส่งมาให้ทางเราตรวจสอบ</p><p><span style=\"background-color: rgba(255, 255, 255, 0.05);\">5. หากไม่เป็นตามเงื่อนไขที่กำหนด ทางเว็บจะขอยึดโบนัสที่เติมให้ลูกค้าคืนเท่านั้น</span></p><p><br></p><p>ตัวอย่างเช่น</p><p>ฝาก 100 รับ 120 บาท สมาชิกต้องมียอดเล่น 600 ขึ้นไป ถึงจะถอนได้</p>",
+      "isMemberPromotionSuccess": 0,
+      "proUnderReview": false,
+      "iscansuccess": true,
+      "mission_last_update": "2025-01-27 11:00:14"
+    }
+  }
+  ```
 }

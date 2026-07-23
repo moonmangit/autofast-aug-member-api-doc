@@ -22,4 +22,59 @@ auth:bearer {
 
 docs {
   รายงานสรุปรายได้และ Turnover ของเครือข่ายสมาชิกสายล่าง โดยเรียกดูรายงานจากการเลือกช่วงวันที่
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "username": "0TMCT6817810",
+        "member_id": 423,
+        "level": "1",
+        "turnover": "800.0000",
+        "commAmount": 3.6986
+      },
+      {
+        "username": "0TMCT6817810",
+        "member_id": 423,
+        "level": "1",
+        "turnover": "1217.2000",
+        "commAmount": 4.7416
+      }
+    ],
+    "links": {
+      "first": "https://affiliate.service.mclsm.com/api/member/summary-downline-report?page=1",
+      "last": "https://affiliate.service.mclsm.com/api/member/summary-downline-report?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://affiliate.service.mclsm.com/api/member/summary-downline-report?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://affiliate.service.mclsm.com/api/member/summary-downline-report",
+      "per_page": 20,
+      "to": 2,
+      "total": 2
+    }
+  }
+  ```
 }

@@ -15,4 +15,37 @@ auth:bearer {
 
 docs {
   /api/member/bankaccount\_info คือ ฟังก์ชั่นสำหรับดึงข้อมูลบัญชีธนาคารของระบบ ที่เมมเบอร์สามารถใช้ฝากเงินเข้าได้ (บัญชีของเอเย่นต์สำหรับให้สมาชิกโอนฝากเงินเพื่อใช้ในการเล่นเกม)
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "id": 1,
+        "merchant_id": 1,
+        "bank_id": 1,
+        "bank_account_no": "XXXXXX3018",
+        "account_name": "ชื่อบัญชี",
+        "phone_no": "083XXXXXXX",
+        "is_can_deposit": true,
+        "is_can_withdraw": true,
+        "is_can_saving": true,
+        "is_auto_approve": true,
+        "is_use_app": false,
+        "max_auto_approve_amount": "100.0000",
+        "min_auto_approve_amount": "1.0000",
+        "min_auto_approve_withdraw_amount": "1.0000",
+        "max_auto_approve_withdraw_amount": "100.0000",
+        "is_use_for_new_member": 0,
+        "ref_bank_bot_id": "1",
+        "is_active": true,
+        "is_sms_bot": false,
+        "is_bank_bot": false,
+        "created_at": "2023-11-20T08:06:40.000000Z",
+        "updated_at": "2024-05-02T06:27:55.000000Z"
+      }
+    ]
+  }
+  ```
 }

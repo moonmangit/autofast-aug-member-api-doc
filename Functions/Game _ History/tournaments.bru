@@ -8,3 +8,23 @@ get {
   url: {{promotion_mclsmURL}}/api/tournament
   auth: inherit
 }
+
+docs {
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "id": 1,
+        "brand": "fg",
+        "event_name": "Fishing_Frenzy_Tournament",
+        "event_url": "https://spade-event.com/enews/event/2024_Aug_Fishing_Frenzy_Tournament/?lang=en-US",
+        "banner": null,
+        "period_from": "2024-08-26 11:00:00",
+        "period_to": "2024-11-25 10:59:00"
+      }
+    ]
+  }
+  ```
+}

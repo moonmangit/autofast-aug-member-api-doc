@@ -44,4 +44,64 @@ docs {
   | partner\_code | Number | No | รหัสพันธมิตร |
   | sub\_domain | String | Yes | ชื่อ subdomain ของเว็บที่ต้องสมัคร |
   | password | String | Yes | รหัสผ่านที่ต้องการใช้เข้าระบบหน้าเล่น |
+
+  **Example response** — `422 Unprocessable Content`
+
+  ```json
+  {
+    "status": "success",
+    "data": {
+      "memberId": 100,
+      "agentId": 6,
+      "marketingId": 9,
+      "marketingChannel": "SEO (0TMCT)",
+      "memberGroupId": 33,
+      "memberGroupName": "SEO (กลุ่มสมาชิกทั่วไป)",
+      "affliateId": null,
+      "affliateName": null,
+      "reference": "0TMCTXXXXXXX",
+      "username": "0TMCTXXXXXXX",
+      "password": null,
+      "creditBalance": 0,
+      "memberStatus": "pending",
+      "partnerId": 0,
+      "partnerName": null,
+      "isOpen": 1,
+      "isPromotion": null,
+      "level": 1,
+      "memberlevel": "Normal x39",
+      "isAffliate": null,
+      "fullNameTH": null,
+      "fullNameEN": null,
+      "phoneNumber": "085XXXXXXX",
+      "countryCode": null,
+      "registerIpAddress": "52.76.51.232",
+      "registerDate": "2024-05-06 12:00:30",
+      "lastLoginDateTime": null,
+      "lastLoginIpAddress": null,
+      "lastLoginLocation": null,
+      "memberBankAccount": {
+        "id": 105,
+        "memberId": 100,
+        "bankAccountNo": "XXXXXXXX5480",
+        "bankId": 3,
+        "bankCode": "BBL",
+        "bankName": "ธนาคารกรุงเทพ",
+        "bankAccountNameEN": null,
+        "bankAccountNameTH": null,
+        "actualBankAccountNameEN": null,
+        "actualBankAccountNameTH": null,
+        "bankAccountStatus": "pending",
+        "bankAccountRemark": null,
+        "IsVerify": 0,
+        "actionBy": "0TMCTXXXXXXX",
+        "updatedDate": "2024-05-06 12:00:30"
+      },
+      "remark": null,
+      "actionBy": "0TMCTXXXXXXX",
+      "createdDate": "2024-05-06 12:00:30",
+      "updatedDate": "2024-05-06 12:00:30"
+    }
+  }
+  ```
 }

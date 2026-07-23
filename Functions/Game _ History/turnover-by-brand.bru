@@ -33,4 +33,25 @@ docs {
   | startDate | String | Yes | เริ่มจากวันที่ / เวลา |
   | endDate | String | Yes | ถึงวันที่ / เวลา |
   | brands | Object | Yes | รหัสค่ายเกม |
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "brand": "pg",
+        "betAmount": "3.000",
+        "turnover": "3.000",
+        "winloss": "-3.000"
+      },
+      {
+        "brand": "jili",
+        "betAmount": "2.400",
+        "turnover": "2.400",
+        "winloss": "-2.000"
+      }
+    ]
+  }
+  ```
 }

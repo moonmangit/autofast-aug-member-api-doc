@@ -19,4 +19,29 @@ auth:bearer {
 
 docs {
   api/member/promotion-info?0=click คือ ฟังก์ชั่นสำหรับตรวจสอบว่าโปรโมชั่นที่เมมเบอร์กำลังทำอยู่นั้นสำเร็จหรือไม่ หรือตรวจสอบว่าโปรโมชั่นรายการนั้นหมดอายุแล้วหรือไม่
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "status": "success",
+    "code": "",
+    "message": "",
+    "data": {
+      "transaction_id": 42705,
+      "promotionId": 76,
+      "promotionName": "โปรโมชั่นรับโชคตรุษจีน เปิดปุ๊บรับโบนัสทันทีสูงสุดถึง 100",
+      "missionLimitAmount": "103.00",
+      "missionCumulativeAmount": "0.00",
+      "missionExpiredDate": "2024-08-13 08:38:25",
+      "missionStatus": "0",
+      "updateAt": "2024-08-12T01:38:26.000000Z",
+      "productTarget": "{\"isAll\":true,\"data\":[{\"type\":\"Casino\"}]}",
+      "message": "โปรโมชั่นรับโชคตรุษจีน เปิดปุ๊บรับโบนัสทันทีสูงสุดถึง 100",
+      "promotionText": "<p>โปรโมชั่นรับโชคตรุษจีน เปิดปุ๊บรับโบนัสทันทีสูงสุดถึง 100</p>",
+      "isMemberPromotionSuccess": 1,
+      "proUnderReview": false
+    }
+  }
+  ```
 }

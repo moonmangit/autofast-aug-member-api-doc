@@ -11,4 +11,69 @@ get {
 
 docs {
   api/member/banks คือ ฟังก์ชั่นสำหรับลิสต์รายชื่อและข้อมูลธนาคารต่างๆ ที่มีอยู่ในระบบ เช่น ชื่อธนาคาร, ชื่อย่อของธนาคาร, โลโก้ธนาคาร เป็นต้น
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "id": 1,
+        "name": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร",
+        "code": "BAAC",
+        "logo": "BAAC.png",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 2,
+        "name": "ธนาคารกรุงศรีอยุธยา",
+        "code": "BAY",
+        "logo": "BAY.png",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 3,
+        "name": "ธนาคารกรุงเทพ",
+        "code": "BBL",
+        "logo": "BBL.png",
+        "created_at": null,
+        "updated_at": null
+      }
+    ],
+    "links": {
+      "first": "https://api.mclsm.com/api/member/banks?page=1",
+      "last": "https://api.mclsm.com/api/member/banks?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://api.mclsm.com/api/member/banks?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://api.mclsm.com/api/member/banks",
+      "per_page": 100,
+      "to": 15,
+      "total": 15
+    }
+  }
+  ```
 }

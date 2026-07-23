@@ -42,4 +42,17 @@ docs {
   | provider | String | Yes | ผู้ให้บบริการ payment gateway |
   | provider\_id | Number | Yes | รหัสผู้ให้บบริการ payment gateway |
   | username | String | Yes | ชื่อสมาชิกในระบบ MCLSM |
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "status": "success",
+    "code": "200",
+    "message": "success",
+    "data": {
+      "url": "https://paymentproviderurl.app/XXXXXXXXX?redirectionUrl=https://provider/paymentqrcode/redirect?orderNo=XXXXXXXX"
+    }
+  }
+  ```
 }

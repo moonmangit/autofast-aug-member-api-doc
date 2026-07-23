@@ -23,4 +23,63 @@ auth:bearer {
 
 docs {
   รายงานสรุปรายได้, Turnover, ยอดฝากรวม และยอดถอนรวม ของสมาชิกสายล่างรายบุคคล
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "username": "0TMCTxxxxxx",
+        "member_id": 423,
+        "level": "1",
+        "turnover": "30.0000",
+        "commAmount": "0.1500",
+        "report_timeF": "2024-05-09",
+        "depositAmount": "100.0000"
+      },
+      {
+        "username": "0TMCTxxxxxx",
+        "member_id": 423,
+        "level": "1",
+        "turnover": "182.0000",
+        "commAmount": "0.9100",
+        "report_timeF": "2024-05-09",
+        "depositAmount": "100.0000"
+      }
+    ],
+    "links": {
+      "first": "https://affiliate.service.mclsm.com/api/member/downline-report?page=1",
+      "last": "https://affiliate.service.mclsm.com/api/member/downline-report?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://affiliate.service.mclsm.com/api/member/downline-report?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://affiliate.service.mclsm.com/api/member/downline-report",
+      "per_page": 20,
+      "to": 14,
+      "total": 14
+    }
+  }
+  ```
 }

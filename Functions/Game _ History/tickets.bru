@@ -24,4 +24,83 @@ auth:bearer {
 
 docs {
   ข้อมูลยอดรวม Game History
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "username": "0TMCT0xxxxxxxxx",
+        "brand": "FASTSPIN",
+        "betId": 131000852,
+        "typeGame": "Game",
+        "id": 1029928622,
+        "product": "fastspin",
+        "gameName": "S-AW01",
+        "betDateTime": "2024-11-26 18:19:39",
+        "settleDateTime": null,
+        "turnover": 2,
+        "bet": 2,
+        "comm": 0,
+        "winlose": -2,
+        "status": "success",
+        "updatedDate": "2024-11-26 18:19:40"
+      },
+      {
+        "username": "0TMCT0xxxxxxxxx",
+        "brand": "FASTSPIN",
+        "betId": 131000840,
+        "typeGame": "Game",
+        "id": 1029927933,
+        "product": "fastspin",
+        "gameName": "S-AW01",
+        "betDateTime": "2024-11-26 18:19:35",
+        "settleDateTime": null,
+        "turnover": 2,
+        "bet": 2,
+        "comm": 0,
+        "winlose": -2,
+        "status": "success",
+        "updatedDate": "2024-11-26 18:19:36"
+      }
+    ],
+    "links": {
+      "first": "https://report.service.mclsm.com/api/member/tickets?page=1",
+      "last": "https://report.service.mclsm.com/api/member/tickets?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://report.service.mclsm.com/api/member/tickets?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://report.service.mclsm.com/api/member/tickets",
+      "per_page": 20,
+      "to": 8,
+      "total": 8,
+      "totalBet": 16,
+      "totalTurnover": 16,
+      "totalWinlose": -13,
+      "totalComm": 0
+    }
+  }
+  ```
 }

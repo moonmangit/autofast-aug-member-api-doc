@@ -20,4 +20,30 @@ auth:bearer {
 
 docs {
   api/report-affiliateinfo คือ ฟังก์ชั่นสำหรับตรวจสอบดูสรุปข้อมูลการฝากถอนของสมาชิกที่ถูกแนะนำภายใต้เมมเบอร์นั้นๆ
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "statusCode": 200,
+    "result": [
+      {
+        "memberId": 1,
+        "username": "xxxxxx1545",
+        "deposit_count": 0,
+        "deposit_amount": 0,
+        "withdraw_count": 0,
+        "withdraw_amount": 0
+      },
+      {
+        "memberId": 2,
+        "username": "xxxxxx1142",
+        "deposit_count": 0,
+        "deposit_amount": 0,
+        "withdraw_count": 0,
+        "withdraw_amount": 0
+      }
+    ]
+  }
+  ```
 }

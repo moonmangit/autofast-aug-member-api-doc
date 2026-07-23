@@ -15,4 +15,111 @@ auth:bearer {
 
 docs {
   /api/member/provider-list/{{merchantId}} คือ ฟังก์ชั่นสำหรับดึงข้อมูลบัญชีเพย์เมนท์เกตเวย์ของระบบ ที่เมมเบอร์สามารถใช้ฝากเงินเข้า หรือถอนเงินออกได้
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "agentId": null,
+        "paymentProviderId": 32,
+        "isActive": 1,
+        "displayOrder": 6,
+        "providerName": "LsmKissVip",
+        "providerCode": "LsmKissVip",
+        "providerType": "QR",
+        "providerProcess": "Deposit",
+        "providerImg": "https://mclsm.s3.ap-southeast-1.amazonaws.com/logo_payment/prompayqr2.png",
+        "providerIsActive": 1,
+        "providerMin": "100.000",
+        "providerMax": "200000.000"
+      },
+      {
+        "agentId": null,
+        "paymentProviderId": 19,
+        "isActive": 1,
+        "displayOrder": 6,
+        "providerName": "LsmPay",
+        "providerCode": "LsmPay",
+        "providerType": "QR",
+        "providerProcess": "Withdraw",
+        "providerImg": "https://mclsm.s3.ap-southeast-1.amazonaws.com/logo_payment/prompayqr2.png",
+        "providerIsActive": 1,
+        "providerMin": "100.000",
+        "providerMax": "200000.000"
+      },
+      {
+        "agentId": null,
+        "paymentProviderId": 28,
+        "isActive": 1,
+        "displayOrder": 6,
+        "providerName": "LSMJONE PAY",
+        "providerCode": "LsmJohnPay",
+        "providerType": "QR",
+        "providerProcess": "Deposit",
+        "providerImg": "https://mclsm.s3.ap-southeast-1.amazonaws.com/logo_payment/prompayqr2.png",
+        "providerIsActive": 1,
+        "providerMin": "20.000",
+        "providerMax": "2000000.000"
+      },
+      {
+        "agentId": null,
+        "paymentProviderId": 36,
+        "isActive": 1,
+        "displayOrder": 6,
+        "providerName": "LSM SmilePay\r\n",
+        "providerCode": "LsmSmilePay",
+        "providerType": "QR",
+        "providerProcess": "Deposit",
+        "providerImg": "https://mclsm.s3.ap-southeast-1.amazonaws.com/logo_payment/prompayqr2.png",
+        "providerIsActive": 1,
+        "providerMin": "100.000",
+        "providerMax": "2000000.000"
+      },
+      {
+        "agentId": null,
+        "paymentProviderId": 16,
+        "isActive": 1,
+        "displayOrder": 6,
+        "providerName": "KissVip",
+        "providerCode": "KissVip",
+        "providerType": "BANK",
+        "providerProcess": "Deposit",
+        "providerImg": "https://mclsm.s3.ap-southeast-1.amazonaws.com/logo_payment/prompayqr2.png",
+        "providerIsActive": 1,
+        "providerMin": "100.000",
+        "providerMax": "200000.000"
+      },
+      {
+        "agentId": null,
+        "paymentProviderId": 30,
+        "isActive": 1,
+        "displayOrder": 6,
+        "providerName": "LSMT PAY",
+        "providerCode": "LsmMtPay",
+        "providerType": "QR",
+        "providerProcess": "Deposit",
+        "providerImg": "https://mclsm.s3.ap-southeast-1.amazonaws.com/logo_payment/prompayqr2.png",
+        "providerIsActive": 1,
+        "providerMin": "100.000",
+        "providerMax": "2000000.000"
+      },
+      {
+        "agentId": null,
+        "paymentProviderId": 18,
+        "isActive": 1,
+        "displayOrder": 6,
+        "providerName": "LsmPay",
+        "providerCode": "LsmPay",
+        "providerType": "QR",
+        "providerProcess": "Deposit",
+        "providerImg": "https://mclsm.s3.ap-southeast-1.amazonaws.com/logo_payment/prompayqr2.png",
+        "providerIsActive": 1,
+        "providerMin": "300.000",
+        "providerMax": "200000.000"
+      }
+    ]
+  }
+  ```
 }

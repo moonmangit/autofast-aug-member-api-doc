@@ -15,4 +15,87 @@ auth:bearer {
 
 docs {
   api/member/promotion-transactions คือ ฟังก์ชั่นสำหรับดูประวัติการรับโปรโมชั่นของเมมเบอร์
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "data": [
+      {
+        "transaction_id": 17577,
+        "promotionId": 57,
+        "promotionName": "โปรโมชั่นยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงสด 1000 บาท",
+        "BonusAmount": "20.0000",
+        "missionLimitAmount": "120.00",
+        "missionCumulativeAmount": "0.00",
+        "missionExpiredDate": "2024-05-06 12:52:05",
+        "missionReceivedDate": "2024-05-05 12:52:06",
+        "missionLastDate": null,
+        "missionStatus": "0",
+        "updateAt": "2024-05-05 12:52:06",
+        "status": "pending"
+      },
+      {
+        "transaction_id": 1169,
+        "promotionId": 1,
+        "promotionName": "สมาชิกใหม่รับโบนัส 30% สูงสุด 1000",
+        "BonusAmount": "1.6733",
+        "missionLimitAmount": "0.00",
+        "missionCumulativeAmount": "0.00",
+        "missionExpiredDate": "2024-04-21 21:32:32",
+        "missionReceivedDate": "2024-04-19 21:32:33",
+        "missionLastDate": "2024-04-19 21:34:16",
+        "missionStatus": "1",
+        "updateAt": "2024-04-19 21:35:51",
+        "status": "success"
+      },
+      {
+        "transaction_id": 167,
+        "promotionId": 57,
+        "promotionName": "โปรโมชั่นยอดฝากแรกของวัน รับโบนัสฟรี 20% สูงสด 1000 บาท",
+        "BonusAmount": "38.1660",
+        "missionLimitAmount": "229.00",
+        "missionCumulativeAmount": "0.00",
+        "missionExpiredDate": "2023-12-23 19:52:05",
+        "missionReceivedDate": "2023-12-22 19:52:05",
+        "missionLastDate": null,
+        "missionStatus": "0",
+        "updateAt": "2023-12-22 19:53:07",
+        "status": "cancel"
+      }
+    ],
+    "links": {
+      "first": "https://promotion.service.mclsm.com/api/member/promotion-transactions?page=1",
+      "last": "https://promotion.service.mclsm.com/api/member/promotion-transactions?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://promotion.service.mclsm.com/api/member/promotion-transactions?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://promotion.service.mclsm.com/api/member/promotion-transactions",
+      "per_page": 30,
+      "to": 3,
+      "total": 3
+    }
+  }
+  ```
 }

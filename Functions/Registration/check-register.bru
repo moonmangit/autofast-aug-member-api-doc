@@ -71,4 +71,15 @@ docs {
   **3. กรณีที่ Agent ไม่เปิดใช้งาน OTP**
 
   - ในกรณีนี้ ฟังก์ชันจะเรียกไปที่ $this->register($request) เพื่อให้ทำงานสมัครสมาชิกต่อ ซึ่งจะส่งผลลัพธ์ตามการทำงานของฟังก์ชัน register
+
+  **Example response** — `200 OK`
+
+  ```json
+  {
+    "is_otp_register": 1,
+    "expires_in": 2,
+    "expires_at": "2025-01-23 11:52:16",
+    "message": "OTP sent successfully."
+  }
+  ```
 }
