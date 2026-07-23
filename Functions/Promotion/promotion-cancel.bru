@@ -1,0 +1,23 @@
+meta {
+  name: promotion-cancel
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{promotion_mclsmURL}}/api/member/promotion-cancel
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {"promotion_id":388}
+}
+
+docs {
+  api/member/promotion-cancel คือ ฟังก์ชั่นสำหรับส่งขอยกเลิกโปรโมชั่นที่รับไปแล้ว
+}

@@ -1,0 +1,24 @@
+meta {
+  name: game-provider
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://api.mclsm.com/api/member/game-provider
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  /api/member/game-provider คือ ฟังก์ชั่นสำหรับดึงข้อมูลรายชื่อเกมจากทาง LSM
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | type | String | Optional | หากต้องการดึงรายชื่อเกมก่อน login ให้ส่งพารามิเตอร์ type = login |
+}

@@ -1,0 +1,25 @@
+meta {
+  name: summary-downline-report
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{affiliate_mclsmURL}}/api/member/summary-downline-report?dateF=2024-05-01&dateT=2024-11-30&page=1&perPage=20
+  auth: bearer
+}
+
+params:query {
+  dateF: 2024-05-01
+  dateT: 2024-11-30
+  page: 1
+  perPage: 20
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  รายงานสรุปรายได้และ Turnover ของเครือข่ายสมาชิกสายล่าง โดยเรียกดูรายงานจากการเลือกช่วงวันที่
+}

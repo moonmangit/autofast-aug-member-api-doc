@@ -1,0 +1,23 @@
+meta {
+  name: affiliate-info
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{affiliate_mclsmURL}}/api/affiliate_info?report_date=2024-08-06&user=1
+  auth: bearer
+}
+
+params:query {
+  report_date: 2024-08-06
+  user: 1
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/affiliate\_info คือ ฟังก์ชั่นสำหรับตรวจสอบดูสรุปข้อมูลการเดิมพันของสมาชิกที่ถูกแนะนำภายใต้เมมเบอร์นั้นๆ
+}

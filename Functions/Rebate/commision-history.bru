@@ -1,0 +1,26 @@
+meta {
+  name: commision-history
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{rebate_mclsmURL}}/api/member/commision-history?dateF=2024-10-01&dateT=2024-10-15&page=1&perPage=20&memberId=262016
+  auth: bearer
+}
+
+params:query {
+  dateF: 2024-10-01
+  dateT: 2024-10-15
+  page: 1
+  perPage: 20
+  memberId: 262016
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  ประวัติรายการธุรกรรมของกระเป๋ า Commission (Rebate) ของสมาชิก
+}

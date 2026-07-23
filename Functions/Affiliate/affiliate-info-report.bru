@@ -1,0 +1,23 @@
+meta {
+  name: affiliate-info-report
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{mclsmURL}}/api/member/report-affiliateinfo?report_date=2024-08-06&user=60
+  auth: bearer
+}
+
+params:query {
+  report_date: 2024-08-06
+  user: 60
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/report-affiliateinfo คือ ฟังก์ชั่นสำหรับตรวจสอบดูสรุปข้อมูลการฝากถอนของสมาชิกที่ถูกแนะนำภายใต้เมมเบอร์นั้นๆ
+}

@@ -1,0 +1,39 @@
+meta {
+  name: turnover
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{promotion_mclsmURL}}/api/member/turnover
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "memberId": 60,
+      "startDate": "2024-08-13 00:00:00",
+      "endDate": "2024-08-13 23:59:59",
+      "category": "Game",
+      "brand": "jili",
+      "limit": 100,
+      "offset": 0
+  }
+}
+
+docs {
+  **api/member/turnover** คือ ฟังก์ชั่นสำหรับดูยอดเทิร์นโอเวอร์ของสมาชิกรายบิล
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | memberId | String | Yes | รหัสสมาชิก |
+  | startDate | String | Yes | เริ่มจากวันที่ / เวลา |
+  | endDate | String | Yes | ถึงวันที่ / เวลา |
+  | category | String | Optional | ประเภทเกม (Game, Casino, Sport, Lotto) |
+  | brand | String | Optional | รหัสค่ายเกม |
+  | limit | Number | Optional | จำนวนข้อมูลที่ส่งกลับ |
+  | offset | Number | Optional | จำนวนข้อมูลที่ต้องการข้าม |
+}

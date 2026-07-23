@@ -1,0 +1,25 @@
+meta {
+  name: ticket-history
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{report_mclsmURL}}/api/member/tickets?page=1&perPage=20&dateF=2024-04-01&dateT=2024-04-30
+  auth: bearer
+}
+
+params:query {
+  page: 1
+  perPage: 20
+  dateF: 2024-04-01
+  dateT: 2024-04-30
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/ticket คือ ฟังก์ชั่นสำหรับดึงข้อมูลประวัติการเล่นเกมของสมาชิก
+}

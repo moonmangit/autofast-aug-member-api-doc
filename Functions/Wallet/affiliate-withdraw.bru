@@ -1,0 +1,35 @@
+meta {
+  name: affiliate-withdraw
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{mclsmURL}}/api/member/affiliate-withdraw
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "amount" : 1
+  }
+}
+
+docs {
+  api/member/affiliate-withdraw คือ ฟังก์ชั่นสำหรับขอถอนรายได้จากแนะนำเพื่อนเข้าสู่กระเป๋าหลักของสมาชิก เมื่อทำรายการขอถอนสำเร็จแล้ว สามารถตรวจสอบสถานะและอนุมัติการถอนได้ที่ระบบหลังบ้าน (Merchant system)
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | amount | Number | Yes | จำนวนเงินที่ต้องการถอน |
+}

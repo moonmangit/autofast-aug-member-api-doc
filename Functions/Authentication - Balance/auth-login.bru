@@ -1,0 +1,31 @@
+meta {
+  name: auth/login
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{mclsmURL}}/api/member/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "username": "หมายเลขโทรศัพท์ของเมมเบอร์",
+      "password": "Password", 
+      "subdomain": "subdomain"
+  }
+}
+
+docs {
+  api/member/auth/login คือ ฟังก์ชั่นสำหรับตรวจสอบข้อมูลของเมมเบอร์ เพื่อนำข้อมูล token และข้อมูลของ user นั้นไปใช้ในฟังก์ชั่นต่างๆของระบบ
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | username | String | Yes | หมายเลขโทรศัพท์ของสมาชิกที่ต้องการล็อคอินเข้าเล่น |
+  | password | String | Yes | รหัสผ่านของสมาชิกที่ต้องการล็อคอินเข้าเล่น |
+  | subdomain | String | Yes | ชื่อ subdomain ของเว็บที่ต้องการเข้าเล่น |
+}

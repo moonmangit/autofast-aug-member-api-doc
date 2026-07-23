@@ -1,0 +1,27 @@
+meta {
+  name: launch-game
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{mclsmURL}}/api/member/launch?user=0TMCTXXXXXXX&brand=pg&code=pg&device=desktop&category=game&lang=th
+  auth: bearer
+}
+
+params:query {
+  user: 0TMCTXXXXXXX
+  brand: pg
+  code: pg
+  device: desktop
+  category: game
+  lang: th
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/launch คือ ฟังก์ชั่นสำหรับเข้าเล่นเกมของแต่ละค่ายเกม
+}

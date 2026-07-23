@@ -1,0 +1,18 @@
+meta {
+  name: promotion-available
+  type: http
+  seq: 7
+}
+
+get {
+  url: https://promotion.service.mclsm.com/api/member/promotion-available
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/promotion-available คือ ฟังก์ชั่นสำหรับดึงรายชื่อโปรโมชั่นที่มีเงื่อนไขตรงกับเมมเบอร์ที่สามารถรับได้ในขณะนั้น
+}

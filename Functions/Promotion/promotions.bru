@@ -1,0 +1,18 @@
+meta {
+  name: promotions
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{promotion_mclsmURL}}/api/member/promotions
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/promotions คือ ฟังก์ชั่นสำหรับดึงข้อมูลโปรโมชั่นทั้งหมดที่อยู่ในกลุ่มสมาชิกของเมมเบอร์
+}

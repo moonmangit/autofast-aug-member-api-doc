@@ -1,0 +1,18 @@
+meta {
+  name: member-history-game-provider
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{mclsmURL}}/api/member/hisplaymem
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  /member/hisplaymem คือ ฟังก์ชั่นสำหรับดึงลิสต์รายชื่อค่ายเกมที่สมาชิกได้เข้าเล่นล่าสุด
+}

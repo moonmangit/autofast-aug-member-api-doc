@@ -1,0 +1,22 @@
+meta {
+  name: promotion-info?0=click
+  type: http
+  seq: 6
+}
+
+get {
+  url: https://promotion.service.mclsm.com/api/member/promotion-info?0=click
+  auth: bearer
+}
+
+params:query {
+  0: click
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/promotion-info?0=click คือ ฟังก์ชั่นสำหรับตรวจสอบว่าโปรโมชั่นที่เมมเบอร์กำลังทำอยู่นั้นสำเร็จหรือไม่ หรือตรวจสอบว่าโปรโมชั่นรายการนั้นหมดอายุแล้วหรือไม่
+}

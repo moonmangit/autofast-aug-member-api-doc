@@ -1,0 +1,20 @@
+meta {
+  name: pendingdepositwithdraw
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{mclsmURL}}/api/member/pendingdepositwithdraw
+  auth: bearer
+}
+
+headers {
+  accept: application/json, text/plain, */*
+  language: th
+  sec-fetch-storage-access: active
+}
+
+auth:bearer {
+  token: {{token}}
+}

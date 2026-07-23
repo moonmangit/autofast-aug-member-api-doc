@@ -1,0 +1,33 @@
+meta {
+  name: Pusher
+  seq: 2
+}
+
+docs {
+  **Pusher คือ การแสดงข้อความแจ้งเตือนบนหน้าจอ**
+
+  - **การติดตั้ง**
+
+  1. install package ด้วย npm หรือ yarn install pusher-js
+  2. ตั้งค่า .env โดยกำหนดค่า PUSHER\_APP\_KEY ให้ตรงกับระบบ MCLSM (สามารถสอบถามขอคีย์ได้จากทีมงาน LSM)
+
+  - "**channel-name**" คือ ชื่อของช่อง (channel) ที่คุณต้องการรับฟังเหตุการณ์ โดยในระบบ MCLSM ใช้ชื่อ "lsmauto." + รหัสสมาชิกในระบบ MCLSM (Member Id)
+  - "**event-name**" คือ ชื่อของเหตุการณ์ที่คุณต้องการรับฟัง ในระบบ MCLSM มีดังนี้
+
+  *- Deposited (การฝากเงิน)*
+
+  *- Withdrawn (การถอนเงิน)*
+
+  *- WithdrawAffiliateApproved (การถอนรายได้จากแนะนำเพื่อน)*
+
+  *- WithdrawRebateApproved (การถอนรายได้จากเงินคืน)*
+
+  *- BonusRecevied (การรับโปรโมชั่น)*
+
+  - **(data) => { ... }** คือ ฟังก์ชันที่จะทำงานเมื่อเหตุการณ์ "event-name" เกิดขึ้นในช่อง "channel-name" โดย data จะเป็นข้อมูลที่ส่งมาพร้อมกับเหตุการณ์
+
+  **ตัวอย่างโค้ด Nuxt + Vuejs ที่ใช้เพื่อรับฟังเหตุการณ์ที่เกิดขึ้นใน Pusher**
+
+  ![nuxt.config.js](https://content.pstmn.io/ed9fcba6-c37f-44ce-98a3-0a46ab95b8ee/aW1hZ2UucG5n)
+  ![default.vue](https://content.pstmn.io/da67dfe0-a2e2-4b10-b668-423b0ddae05b/aW1hZ2UucG5n)
+}

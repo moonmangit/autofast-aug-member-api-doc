@@ -1,0 +1,18 @@
+meta {
+  name: transaction
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{mclsmURL}}/api/member/depositwithdraw
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/depositwithdraw คือ ฟังก์ชั่นสำหรับดูข้อมูลรายการฝาก / ถอน ของสมาชิก
+}

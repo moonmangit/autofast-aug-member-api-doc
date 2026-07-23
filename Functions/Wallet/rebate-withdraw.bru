@@ -1,0 +1,35 @@
+meta {
+  name: rebate-withdraw
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{mclsmURL}}/api/member/rebate-withdraw
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "amount" : 1
+  }
+}
+
+docs {
+  api/member/rebate-withdraw คือ ฟังก์ชั่นสำหรับขอถอนรายได้จากเงินคืนเข้าสู่กระเป๋าหลักของสมาชิก เมื่อทำรายการขอถอนสำเร็จแล้ว สามารถตรวจสอบสถานะและอนุมัติการถอนได้ที่ระบบหลังบ้าน (Merchant system)
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | amount | Number | Yes | จำนวนเงินที่ต้องการถอน |
+}

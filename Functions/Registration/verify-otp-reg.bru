@@ -1,0 +1,113 @@
+meta {
+  name: verify-otp-reg
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{mclsmURL}}/api/member/verify-otp-reg
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "bank_id": 3,
+      "bank_no": "8596321406",
+      "channel": null,
+      "code": null,
+      "email": null,
+      "full_name_th": "sunisa k",
+      "login_username": null,
+      "otp": "696720",
+      "partner_code": null,
+      "password": "1234567890",
+      "phone_number": "0913834509",
+      "sub_domain": "otmct"
+
+  }
+}
+
+docs {
+  /api/member/verify-otp-reg คือ ฟังก์ชันสำหรับ **ยืนยันรหัส OTP (One-Time Password)** ที่ถูกส่งไปยังหมายเลขโทรศัพท์ของผู้ใช้ โดยจะตรวจสอบว่า OTP ที่ผู้ใช้ส่งมายังระบบนั้นถูกต้องหรือไม่ และดำเนินการสมัครสมาชิก
+
+  ![](https://content.pstmn.io/31f9a924-3421-4630-8b69-d4b794b84317/aW1hZ2UucG5n)
+
+  **Response**
+
+  **1. กรณี Validation ล้มเหลว**
+
+  - **HTTP Status Code**: 400
+  - **Response Body**:
+
+  json
+
+  {
+
+    "code": 400,
+
+    "message": "ข้อความแสดงข้อผิดพลาดแรก (จาก Validator)",
+
+    "errors": {
+
+        "field\_name": ["ข้อความแสดงข้อผิดพลาดในฟิลด์ที่ไม่ผ่าน"]
+
+    }
+
+  }
+
+  **2. กรณี OTP หมดอายุ หรือไม่มี OTP ใน Cache**
+
+  - **HTTP Status Code**: 400
+  - **Response Body**:
+
+  json
+
+  {
+
+    "code": 400,
+
+    "message": "OTP expired. Please request a new one"
+
+  }
+
+  **3. กรณี OTP ถูกต้อง**
+
+  - ในกรณีที่ OTP ตรงกับข้อมูลใน Cache:
+
+    - **ฟังก์ชัน register จะถูกเรียกใช้งาน** ซึ่งจะดำเนินการสมัครสมาชิกต่อ
+    - Response จะเป็นไปตามผลลัพธ์ของฟังก์ชัน register
+
+  {
+
+      "status": "success",
+
+      "data": {
+
+          "memberId": 979044,
+
+          "agentId": 6,
+
+          "marketingId": 9,
+
+  ……..
+
+      }
+
+  }
+
+  **4. กรณี OTP ไม่ถูกต้อง**
+
+  - **HTTP Status Code**: 400
+  - **Response Body**:
+
+  json
+
+  {
+
+    "code": 400,
+
+    "message": "Incorrect OTP. Please try again"
+
+  }
+}

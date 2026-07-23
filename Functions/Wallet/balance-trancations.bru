@@ -1,0 +1,24 @@
+meta {
+  name: balance-trancations
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{mclsmURL}}/api/member/balance-trancations?page=1&per_page=20&product_type=Rebate,Promotion
+  auth: bearer
+}
+
+params:query {
+  page: 1
+  per_page: 20
+  product_type: Rebate,Promotion
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/balance-trancations คือ ฟังก์ชั่นสำหรับดูรายการเคลื่อนไหวในกระเป๋าเงินของเมมเบอร์
+}

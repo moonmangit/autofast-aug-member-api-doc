@@ -1,0 +1,33 @@
+meta {
+  name: checkagent
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{mclsmURL}}/api/checkagent
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "merchantId": 107,
+      "agentId": 115
+  }
+}
+
+docs {
+  api/checkagent คือ ฟังก์ชั่นสำหรับตรวจสอบข้อมูล ของ agent ภายใต้ merchantId ว่ามีข้อมูล อยู่ในระบบ หรือไม่
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | merchantId | Integer | Yes | รหัส merchant |
+  | agentId | Integer | Yes | รหัสเอเย่นต์ |
+}

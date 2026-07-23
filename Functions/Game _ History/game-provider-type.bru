@@ -1,0 +1,23 @@
+meta {
+  name: game-provider-type
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{mclsmURL}}/api/member/game-provider-type?type=casino,slot&provider=yeebet,pg
+  auth: bearer
+}
+
+params:query {
+  type: casino,slot
+  provider: yeebet,pg
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  API Provider by Game Types
+}

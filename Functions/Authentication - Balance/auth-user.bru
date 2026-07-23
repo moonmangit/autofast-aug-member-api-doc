@@ -1,0 +1,18 @@
+meta {
+  name: auth/user
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{mclsmURL}}/api/member/auth/user
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/member/auth/user คือ ฟังก์ชั่นสำหรับตรวจสอบข้อมูลต่างๆ และยอดคงเหลือของเมมเบอร์ เช่น เงื่อนไขการฝาก/ถอน, บัญชีธนาคารของสมาชิก, กลุ่มและช่องทางงการตลาดที่สมาชิกอยู่ เป็นต้น โดย token ที่นำมาใช้นั้นเป็น token ที่ได้จากการเข้า auth/login แล้ว
+}

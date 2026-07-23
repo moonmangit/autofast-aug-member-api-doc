@@ -1,0 +1,23 @@
+meta {
+  name: affiliate-overview
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{affiliate_mclsmURL}}/api/affiliate_overview?report_date=2024-05-06&user=60
+  auth: bearer
+}
+
+params:query {
+  report_date: 2024-05-06
+  user: 60
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+docs {
+  api/affiliate\_overview คือ ฟังก์ชั่นสำหรับตรวจสอบดูรายการสรุปเกี่ยวกับการแนะนำเพื่อนของสมาชิก เช่น จำนวนสมาชิกทั้งหมด, จำนวนคลิกลิงค์แนะนำเพื่อน, จำนวนสมาชิกใหม่, จำนวนฝากครั้งแรก, ยอดคอมมิชชั่น, ยอดเทิร์นโอเวอร์ และ ยอดชนะ/เสีย
+}

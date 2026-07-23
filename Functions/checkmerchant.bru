@@ -1,0 +1,31 @@
+meta {
+  name: checkmerchant
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{mclsmURL}}/api/checkmerchant
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+      "merchantId": 107
+  }
+}
+
+docs {
+  api/checkmerchant คือ ฟังก์ชั่นสำหรับตรวจสอบ merchantId ว่ามีข้อมูล อยู่ในระบบ หรือไม่
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | merchantId | Integer | Yes | รหัส merchant |
+}

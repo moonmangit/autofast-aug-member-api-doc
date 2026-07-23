@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Frontend-API-AutoFast",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,47 @@
+meta {
+  name: registers
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{mclsmURL}}/api/member/registers
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+      "phone_number":"085XXXXXXX",
+      "bank_no":"XXXXXXXX5480",
+      "bank_id":3,
+      "full_name_th":"ชื่อบัญชี",
+      "channel":null,
+      "code":null,
+      "partner_code":null,
+      "sub_domain":"otmct1",
+      "password":"password"
+  }
+}
+
+docs {
+  api/member/registers คือ ฟังก์ชั่นสำหรับสมัครสมาชิก เมื่อส่งข้อมูลสมัครเสร็จแล้ว สามารถตรวจสอบสถานะของสมาชิกได้ที่ระบบหลังบ้าน (Merchant system)
+
+  **Request parameters**
+
+  | Parameter | Type | Required | Description |
+  | --- | --- | --- | --- |
+  | phone\_number | Number | Yes | หมายเลขโทรศัพท์ของสมาชิกที่ต้องการสมัคร |
+  | bank\_no | Number | Yes | หมายเลขบัญชีธนาคารของสมาชิกที่ต้องการสมัคร |
+  | bank\_id | Number | Yes | รหัสธนาคารที่ใช้สมัคร |
+  | full\_name\_th | String | Yes | ชื่อบัญชีที่ต้องการสมัคร |
+  | channel | Number | No | รหัสช่องทางการตลาดจากผู้แนะนำ |
+  | code | Number | No | รหัสผู้แนะนำ |
+  | partner\_code | Number | No | รหัสพันธมิตร |
+  | sub\_domain | String | Yes | ชื่อ subdomain ของเว็บที่ต้องสมัคร |
+  | password | String | Yes | รหัสผ่านที่ต้องการใช้เข้าระบบหน้าเล่น |
+}
